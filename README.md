@@ -1,4 +1,4 @@
-<p align="center"><img src="../../images/banner.svg" alt="HentaiPark · 18+" width="100%"></p>
+<p align="center"><img src="docs/images/banner.svg" alt="HentaiPark · 18+" width="100%"></p>
 
 <p align="center"><strong>An adult content client. Discover, read, watch and collect in one place.</strong></p>
 
